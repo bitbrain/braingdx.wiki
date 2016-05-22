@@ -21,4 +21,8 @@ public class MyGameClass extends BrainGdxGame {
    /* the rest of your code */
 }
 ```
-Now your game runs with braingdx. Feel free to use the whole toolkit. Which power does the `BrainGdxGame` class have? Find it out on the game section.
+Now your game runs with braingdx!
+
+# What's next?
+
+Head up to the next chapter where the `BrainGdxGame` class is covered in more detail.
