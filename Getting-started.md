@@ -1,1 +1,3 @@
-Welcome to the braingdx wiki! 
+# Why braingdx?
+
+The existing [libgdx project](https://libgdx.badlogicgames.com) comes with great functionality and utilities. However, during different game jams I noticed that I always had to write the same "boilerplate" code over and over. Plugging together several components and setting up a rendering pipeline with object pooling, tweening and shaders. As a result I put all these utilities in an own Gradle project which inherited from libgdx and called it *braingdx*. This library was born and I am proud to share with you my utility collection to write more awesome games in Java!
