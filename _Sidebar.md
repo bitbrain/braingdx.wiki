@@ -1,6 +1,7 @@
 # Table of Contents
 
 :computer: [**Screens**](screens)
+* [Screen Transitions](screen-transitions)
 
 :movie_camera: [**Rendering**](rendering)
 
