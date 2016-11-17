@@ -1,13 +1,13 @@
 # Table of Contents
 
-:computer: [Screens](screens)
+:computer: [**Screens**](screens)
 
-:rainbow: [Rendering](rendering)
+:rainbow: [**Rendering**](rendering)
 
-:earth_asia: [Game World](game-world)
+:earth_asia: [**Game World**](game-world)
 
-:monkey_face: [Behaviors](behaviors)
+:monkey_face: [**Behaviors**](behaviors)
 
-:flashlight: [Lighting](lighting)
+:flashlight: [**Lighting**](lighting)
 
-:sparkles: [Particles](particles)
+:sparkles: [**Particles**](particles)
