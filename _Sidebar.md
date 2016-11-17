@@ -1,3 +1,3 @@
 # Table of Contents
 
-* [Screens](screens)
+:computer: [Screens](screens)
