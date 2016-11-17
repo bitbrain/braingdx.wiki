@@ -1,16 +1,16 @@
 # Table of Contents
 
 :computer: [**Screens**](screens)
-
 * [Screen Transitions](screen-transitions)
 
 :movie_camera: [**Rendering**](rendering)
-
 * [Render Pipeline](render-pipeline)
 
 :earth_asia: [**Game World**](game-world)
 
 :monkey_face: [**Behaviors**](behaviors)
+* [RandomMovementBehavior](randommovementbehavior)
+* [PointLightBehavior](pointlightbehavior)
 
 :flashlight: [**Lighting**](lighting)
 
