@@ -1,1 +1,3 @@
-# Menu
+# Table of Contents
+
+* [Screens](screens)
