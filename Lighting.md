@@ -32,9 +32,3 @@ config.shadows(false) // disable shadows
 // Apply configuration
 getLightingManager().setConfig(config);
 ```
-## Box 2D support
-In order to use all features of Box2D together with the lighting just use the inbuilt `World` physics class:
-```java
-World world = getWorld();
-/* ... */
-```
