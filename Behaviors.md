@@ -38,5 +38,5 @@ behaviorManager.apply(object, new MyBehavior());
 
 **braingdx** implements already some behaviors which can be used:
 
-* **RandomMovementBehavior** moves the object randomly in the world. The velocity and random factor can be configured.
-* **PointLightBehavior** creates a `PointLight` and attaches it to a given `GameObject`.
+* [**RandomMovementBehavior**](randommovementbehavior) moves the object randomly in the world. The velocity and random factor can be configured.
+* [**PointLightBehavior**](pointlightbehavior) creates a `PointLight` and attaches it to a given `GameObject`.
