@@ -2,7 +2,7 @@
 
 :computer: [**Screens**](screens)
 
-:rainbow: [**Rendering**](rendering)
+:movie_camera: [**Rendering**](rendering)
 
 :earth_asia: [**Game World**](game-world)
 
