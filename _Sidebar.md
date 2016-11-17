@@ -6,6 +6,8 @@
 
 :movie_camera: [**Rendering**](rendering)
 
+* [Render Pipeline](render-pipeline)
+
 :earth_asia: [**Game World**](game-world)
 
 :monkey_face: [**Behaviors**](behaviors)
