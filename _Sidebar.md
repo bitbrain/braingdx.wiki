@@ -1,3 +1,4 @@
 # Table of Contents
 
-:computer: [Screens](screens)
+1. :computer: [Screens](screens)
+2. :rainbow: [Rendering](rendering)
