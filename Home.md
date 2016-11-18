@@ -1,3 +1,5 @@
+![braingdx-logo](https://github.com/bitbrain/braingdx/raw/master/logo.png)
+
 # Why brainGDX?
 
 Welcome to the brainGDX wiki! This framework is especially made for those who want to write games quickly without spending time on shaders, render pipelines and screen transitions. In this wiki you learn all features of libGDX, how to apply them and how to write your own extensions:
