@@ -2,6 +2,8 @@
 
 # Why brainGDX?
 
+> braingdx is **libgdx** on stereoids, allowing you to create feature-rich games within a couple of hours.
+
 Welcome to the brainGDX wiki! This framework is especially made for those who want to write games quickly without spending time on shaders, render pipelines and screen transitions. In this wiki you learn all features of libGDX, how to apply them and how to write your own extensions:
 
 * **Scene transitions** how to switch between screens by applying different and custom animations
