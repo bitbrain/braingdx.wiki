@@ -15,3 +15,5 @@
 :flashlight: [**Lighting**](lighting)
 
 :sparkles: [**Particles**](particles)
+
+:running: [**Animations**](animations)
