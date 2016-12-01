@@ -15,7 +15,7 @@ SpriteSheet sheet = new SpriteSheet(texture, 12, 8);
 getRenderManager().register(RPG_CHARACTER_ID, new AnimationRenderer(
    new SpriteSheetAnimation(sheet)
       // 4th tile from the left (3=index)
-      .offset(3, 0)
+      .origin(3, 0)
       // change frame every 200ms
       .interval(0.2f)
       // Animate directional
