@@ -14,11 +14,16 @@ SpriteSheet sheet = new SpriteSheet(texture, 12, 8);
 // Describe how GameObjects of type 'RPG_CHARACTER_ID' should be rendered
 getRenderManager().register(RPG_CHARACTER_ID, new AnimationRenderer(
    new SpriteSheetAnimation(sheet)
-      .offset(3, 0) // 4th tile from the left (3=index)
-      .interval(0.2f) // change frame every 200ms
-      .direction(Direction.HORIZONTAL) // Animate directional
-      .type(AnimationTypes.FORWARD_YOYO) // Animate to the end and then backwards and repeat
-      .frames(3) // the animation of the character has only 3 frames in total
+      // 4th tile from the left (3=index)
+      .offset(3, 0)
+      // change frame every 200ms
+      .interval(0.2f)
+      // Animate directional
+      .direction(Direction.HORIZONTAL)
+      // Animate to the end and then backwards and repeat
+      .type(AnimationTypes.FORWARD_YOYO)
+      // the animation of the character has only 3 frames in total
+      .frames(3) 
    )
 );
 ```
