@@ -13,12 +13,13 @@ Texture texture = SharedAssetManager.getInstance().get(Assets.RPG.CHARACTER_TILE
 SpriteSheet sheet = new SpriteSheet(texture, 12, 8);
 // Describe how GameObjects of type 'RPG_CHARACTER_ID' should be rendered
 getRenderManager().register(RPG_CHARACTER_ID, new AnimationRenderer(
-	   new SpriteSheetAnimation(sheet)
-	      .offset(3, 0) // 4th tile from the left (3=index)
-	      .interval(0.2f) // change frame every 200ms
-	      .direction(Direction.HORIZONTAL) // Animate directional
-	      .type(AnimationTypes.FORWARD_YOYO) // Animate to the end and then backwards and repeat
-	      .frames(3) // the animation of the character has only 3 frames in total
-	));
+   new SpriteSheetAnimation(sheet)
+      .offset(3, 0) // 4th tile from the left (3=index)
+      .interval(0.2f) // change frame every 200ms
+      .direction(Direction.HORIZONTAL) // Animate directional
+      .type(AnimationTypes.FORWARD_YOYO) // Animate to the end and then backwards and repeat
+      .frames(3) // the animation of the character has only 3 frames in total
+   )
+);
 ```
 The result will be a moving character which walks down without moving.
