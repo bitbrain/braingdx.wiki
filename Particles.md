@@ -1,3 +1,5 @@
+**DEPRECATED!**
+
 Particles make everything better: explosions, smoke, rocket trails, blood, tears and yes: even water and fire! Fortunately **libgdx** already supports [particle systems natively](https://github.com/libgdx/libgdx/wiki/2D-ParticleEffects) and also comes with an own [particle editor](https://github.com/libgdx/libgdx/wiki/2D-Particle-Editor) where you can create your own particle effects.
 
 **braingdx** aims for an easy integration with **libgdx** by providing extendable interfaces and utilities to add particle effects without a hassle:
