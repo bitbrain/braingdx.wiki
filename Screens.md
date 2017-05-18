@@ -3,7 +3,7 @@ The concept of a screen is already implemented in [libgdx](https://github.com/li
 public class MyScreen extends AbstractScreen<BrainGdxGame> {
 
     // Required constructor by brainGDX
-    public BrainGdxWelcomeScreen(BrainGdxGame game) {
+    public MyScreen (BrainGdxGame game) {
 	super(game);
     }
 
@@ -11,6 +11,7 @@ public class MyScreen extends AbstractScreen<BrainGdxGame> {
     protected void onCreateStage(Stage stage, int width, int height) {
         // is called when the screen stage is created.
     }
+}
 ```
 Now since we have created our first screen we have to register it to brainGDX. To use brainGDX properly you have to define your main game class in your **core** project as follows:
 ```java
