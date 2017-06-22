@@ -12,6 +12,8 @@
 * [RandomMovementBehavior](randommovementbehavior)
 * [PointLightBehavior](pointlightbehavior)
 
+[**Asset Management**](Asset-Management)
+
 :flashlight: [**Lighting**](lighting)
 
 :sparkles: [**Particles**](particles)
