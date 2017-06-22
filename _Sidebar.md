@@ -12,7 +12,7 @@
 * [RandomMovementBehavior](randommovementbehavior)
 * [PointLightBehavior](pointlightbehavior)
 
-[**Asset Management**](Asset-Management)
+:honey_pot: [**Asset Management**](Asset-Management)
 
 :flashlight: [**Lighting**](lighting)
 
