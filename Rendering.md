@@ -27,4 +27,4 @@ brainGDX already comes with various predefined renderers which you can use to de
 * **AnimationRenderer** renders a defined animation.
 * **ParticleRenderer** renders a particle effect onto the given renderer (decorator).
 
-To learn how to use the renderers in order to display entities on the screen [continue with the next chapter](https://github.com/MyRealityCoding/braingdx/wiki/03.-Game-World).
+To learn how to use the renderers in order to display entities on the screen [continue with the next chapter](https://github.com/bitbrain/braingdx/wiki/game-world).
