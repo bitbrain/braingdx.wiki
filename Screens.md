@@ -8,7 +8,7 @@ public class MyScreen extends AbstractScreen<BrainGdxGame> {
     }
 
     @Override
-    protected void onCreateStage(Stage stage, int width, int height) {
+    protected void onCreate(GameContext context) {
         // is called when the screen stage is created.
     }
 }
