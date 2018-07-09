@@ -66,6 +66,7 @@ The following configuration is provided by default:
 | Fonts | [FreeTypeFontGenerator](https://github.com/libgdx/libgdx/wiki/Gdx-freetype) |*depends on Freetype|
 | Particles | [ParticleEffect](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/graphics/g2d/ParticleEffect.html) |
 | TiledMaps | [TiledMap](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/maps/tiled/TiledMap.html) |
+
 The configuration can be changed or extended by providing it on initialization:
 ```java
 public class MyGame extends BrainGdxGame {
