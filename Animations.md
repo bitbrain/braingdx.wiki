@@ -12,7 +12,7 @@ Texture texture = SharedAssetManager.getInstance().get(Assets.RPG.CHARACTER_TILE
 // Convert the texture into a sprite sheet and describe how many tiles exist
 SpriteSheet sheet = new SpriteSheet(texture, 12, 8);
 // Describe how GameObjects of type 'RPG_CHARACTER_ID' should be rendered
-getRenderManager().register(RPG_CHARACTER_ID, new AnimationRenderer(
+context.getRenderManager().register(RPG_CHARACTER_ID, new AnimationRenderer(
    new SpriteSheetAnimation(sheet)
       // 4th tile from the left (3=index)
       .origin(3, 0)
