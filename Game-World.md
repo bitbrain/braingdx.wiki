@@ -1,7 +1,7 @@
-Every screen has an own `GameWorld` object, available via the `getGameWorld()` method. Worlds contain objects of type `GameObject` in order to make games alive:
+Every screen has an own `GameWorld` object, available via the `context.getGameWorld()` method. Worlds contain objects of type `GameObject` in order to make games alive:
 ```java
 // inside an AbstractScreen implementation
-GameWorld world = getGameWorld();
+GameWorld world = context.getGameWorld();
 // Creating a new game object in the world
 GameObject object = world.addGameObject();
 // Set the position of the game object in the world
@@ -14,7 +14,7 @@ When running the game you will not see anything because the concept of game obje
 As explained in the [Rendering chapter](https://github.com/bitbrain/braingdx/wiki/02.-Rendering) we need to register a renderer in order to display game objects on the screen:
 ```java
 // Retrieve the renderManager instance
-RenderManager renderManager = getRenderManager();
+RenderManager renderManager = context.getRenderManager();
 // Registering a new renderer for game objects of type '1'
 renderManager.register(1, new QuadRenderer(Color.RED));
 // Set the type to '1'
@@ -26,7 +26,7 @@ When running again you should see a red square on the screen. Congratulations. Y
 
 We can display game objects on the screen but we can not move in the world without having a camera. **libgdx** already implements an [OrthographicCamera](https://github.com/libgdx/libgdx/wiki/Orthographic-camera) class which is used by **braingdx** in order to add additional functionality:
 ```java
-GameCamera camera = getGameCamera();
+GameCamera camera = context.getGameCamera();
 // Camera now tracks the game object
 camera.setTracking(object);
 // Speed how fast the camera should track the game object
@@ -43,7 +43,7 @@ OrthographicCamera libgdxCamera = camera.getInternalCamera();
 
 By default a game world has infinite size in terms of bounds. However, when building a side scroller or space game you want to remove game objects as soon as they leave the screen/bounds of the world. **braingdx** provides a utility of so called *World Bounds*:
 ```java
-GameWorld world = getGameWorld();
+GameWorld world = context.getGameWorld();
 // Set the world bounds to 1000px width and 2000px height
 world.setBounds(new RectWorldBounds(1000, 2000));
 ```
