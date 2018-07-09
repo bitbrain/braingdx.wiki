@@ -1,1 +1,53 @@
- TODO
+Asset Management has been taken to the next level in **braingdx**. On an average gamejam, developers do spend quite some time on setting up assets and accessing them via the [AssetManager](https://github.com/libgdx/libgdx/wiki/Managing-your-assets) in libgdx. However, this can introduce lots of boilerplate code, since you have to load all your assets in beforehand. This is where a so called `GameAssetLoader` comes into play:
+
+```java
+public class MyAssetLoader implements GameAssetLoader {
+
+   @Override
+   public void put(Map<String, Class<?>> map) {
+      map.put("player.png", Texture.class);
+   }
+}
+```
+**braingdx** will automatically pick up the assets defined and load them for you. Make sure to provide your asset loader within the `BrainGdxGame` class:
+```java
+public class MyGame extends BrainGdxGame {
+
+    @Override
+    protected GameAssetLoader getAssetLoader() {
+	return new MyAssetLoader();
+    }
+
+    /** rest of the class **/
+}
+```
+# Automatic Asset Loading
+The current approach allows us to automate things where needed. As a developer on a game jam I do not want to care about registering my assets. Ideally, the workflow should look like this:
+1. move asset into `/assets` folder
+2. define asset constant
+3. use your asset straight away
+This is possible with the so called [SmartAssetLoader](https://github.com/bitbrain/braingdx/blob/master/core/src/main/java/de/bitbrain/braingdx/assets/SmartAssetLoader.java) introduced in [0.1.0](https://github.com/bitbrain/braingdx/blob/master/CHANGELOG.md#version-010).
+
+## Defining asset constants
+
+Create a new interface called `Assets` which looks like this:
+```java
+public interface Assets {
+   interface Textures {
+      String PLAYER = "player.png";
+   }
+}
+```
+After doing that you simply enable smart asset loading within your `BrainGdxGame` class:
+```java
+public class MyGame extends BrainGdxGame {
+
+    @Override
+    protected GameAssetLoader getAssetLoader() {
+	return new SmartAssetLoader(Assets.class);
+    }
+
+    /** rest of the class **/
+}
+```
+**braingdx** will automatically pick up your assets and load them respectively. **braingdx** knows how to translate assets into Java objects (e.g. [Texture](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/graphics/Texture.html), [Music](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Music.html), [Sound](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Sound.html), [TiledMap](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/maps/tiled/TiledMap.html)) by scanning the name of the sub-interface in your `Assets` interface.
