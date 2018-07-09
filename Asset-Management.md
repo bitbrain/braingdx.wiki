@@ -21,14 +21,14 @@ public class MyGame extends BrainGdxGame {
     /** rest of the class **/
 }
 ```
-# Automatic Asset Loading
+## Automatic Asset Loading
 The current approach allows us to automate things where needed. As a developer on a game jam I do not want to care about registering my assets. Ideally, the workflow should look like this:
 1. move asset into `/assets` folder
 2. define asset constant
 3. use your asset straight away
 This is possible with the so called [SmartAssetLoader](https://github.com/bitbrain/braingdx/blob/master/core/src/main/java/de/bitbrain/braingdx/assets/SmartAssetLoader.java) introduced in [0.1.0](https://github.com/bitbrain/braingdx/blob/master/CHANGELOG.md#version-010).
 
-## Defining asset constants
+### Defining asset constants
 
 Create a new interface called `Assets` which looks like this:
 ```java
@@ -38,6 +38,8 @@ public interface Assets {
    }
 }
 ```
+### Enabling smart asset loading
+
 After doing that you simply enable smart asset loading within your `BrainGdxGame` class:
 ```java
 public class MyGame extends BrainGdxGame {
@@ -51,3 +53,16 @@ public class MyGame extends BrainGdxGame {
 }
 ```
 **braingdx** will automatically pick up your assets and load them respectively. **braingdx** knows how to translate assets into Java objects (e.g. [Texture](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/graphics/Texture.html), [Music](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Music.html), [Sound](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Sound.html), [TiledMap](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/maps/tiled/TiledMap.html)) by scanning the name of the sub-interface in your `Assets` interface.
+
+### Smart Loading Configuration
+
+The following configuration is provided by default:
+
+| Interface Name|LibGdx Class |Notes
+|----|----|----|
+| Sounds | [Sound](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Sound.html) ||
+| Musics | [Music](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Music.html) ||
+| BitmapFonts | [BitmapFont](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/graphics/g2d/BitmapFont.html) ||
+| Fonts | [FreeTypeFontGenerator](https://github.com/libgdx/libgdx/wiki/Gdx-freetype) |*depends on Freetype|
+| Particles | [ParticleEffect](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/graphics/g2d/ParticleEffect.html) |
+| TiledMaps | [TiledMap](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/maps/tiled/TiledMap.html) |
