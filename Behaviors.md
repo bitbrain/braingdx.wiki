@@ -27,8 +27,8 @@ public class MyBehavior implements Behavior {
 /* ... */
 
 // in your AbstractScreen implementation
-BehaviorManager behaviorManager = getBehaviorManager();
-GameObject object = getGameWorld().addObject();
+BehaviorManager behaviorManager = context.getBehaviorManager();
+GameObject object = context.getGameWorld().addObject();
 behaviorManager.apply(object, new MyBehavior());
 ```
 
