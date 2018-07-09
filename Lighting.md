@@ -1,6 +1,6 @@
 Lighting is an essential part to make environments more real and add day and night cycles to your game. Also you can use it to write horror or puzzle games. **braingdx** implements [box2dlights](https://github.com/libgdx/box2dlights) very easily:
 ```java
-LightingManager lightingManager = getLightingManager();
+LightingManager lightingManager = context.getLightingManager();
 // Set ambient color to red (ff0000)
 lightingManager.setAmbientLight(Color.RED);
 // Add a blue point light at [100,100] with radius=250
@@ -10,7 +10,7 @@ lightingManager.removePointLight("my-point-light");
 ```
 It is also possible to dynamically add lights and attach them to `GameObject` instances:
 ```java
-GameObject object = getGameWorld().addGameObject();
+GameObject object = context.getGameWorld().addGameObject();
 getBehaviorManager().apply(
      object, 
      new PointLightBehavior(200f, Color.RED, lightingManager
@@ -30,5 +30,5 @@ config.shadows(false) // disable shadows
       .culling(false); // disable culling
 
 // Apply configuration
-getLightingManager().setConfig(config);
+context.getLightingManager().setConfig(config);
 ```
