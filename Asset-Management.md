@@ -66,3 +66,20 @@ The following configuration is provided by default:
 | Fonts | [FreeTypeFontGenerator](https://github.com/libgdx/libgdx/wiki/Gdx-freetype) |*depends on Freetype|
 | Particles | [ParticleEffect](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/graphics/g2d/ParticleEffect.html) |
 | TiledMaps | [TiledMap](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/maps/tiled/TiledMap.html) |
+The configuration can be changed or extended by providing it on initialization:
+```java
+public class MyGame extends BrainGdxGame {
+
+    @Override
+    protected GameAssetLoader getAssetLoader() {
+       SmartAssetLoaderConfiguration config = SmartAssetLoader.defaultConfiguration();
+       config.getClassMapping.put("CustomType", Custom.class);
+       // Make sure to register the loading of this new asset
+       SharedAssetManager.getInstance().register(Custom.class, new CustomLoader(SharedAssetManager.fileHandleResolver));
+	   return new SmartAssetLoader(Assets.class, config);
+    }
+
+    /** rest of the class **/
+}
+```
+Read more on [this article how to register custom assets in libgdx](https://github.com/libgdx/libgdx/wiki/Managing-your-assets).
