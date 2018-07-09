@@ -96,3 +96,9 @@ public interface Assets {
 }
 ```
 Read more on [this article how to register custom assets in libgdx](https://github.com/libgdx/libgdx/wiki/Managing-your-assets).
+### Accessing smart loaded assets
+In order to access an asset, simply do the following:
+```java
+AssetManager assetManager = SharedAssetManager.getInstance();
+Texture playerTexture = assetManager.get(Assets.Textures.PLAYER, Texture.class);
+```
