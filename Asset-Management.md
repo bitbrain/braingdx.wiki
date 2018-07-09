@@ -83,4 +83,16 @@ public class MyGame extends BrainGdxGame {
     /** rest of the class **/
 }
 ```
+Doing that allows you to load custom asset types by defining them inside your `Assets` interface:
+```java
+public interface Assets {
+   interface Textures {
+      String PLAYER = "player.png";
+   }
+   interface CustomType {
+      String CUSTOM_ASSET = "asset.custom";
+   }
+   /** more assets defined below **/
+}
+```
 Read more on [this article how to register custom assets in libgdx](https://github.com/libgdx/libgdx/wiki/Managing-your-assets).
