@@ -6,6 +6,7 @@
 :movie_camera: [**Rendering**](rendering)
 * [Game Camera](game-camera)
 * [Render Pipeline](render-pipeline)
+* [Shaders](shaders)
 
 :earth_asia: [**Game World**](game-world)
 
