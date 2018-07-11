@@ -6,7 +6,7 @@ Rendering is a crucial part in the brainGDX framework. libgdx already provides c
 
 This chapter focues on the following aspects:
 
-* **Rendering** displaying pixels onto the screen
-* **Game Camera** using a virtual camera
-* **Render Pipelines** how things are rendered onto the screen
-* **Shaders** modifying pixels onto the screen
+* **[Renderer](renderer)** displaying pixels onto the screen
+* **[Game Camera](game-camera)** using a virtual camera
+* **[Render Pipelines](render-pipelines)** how things are rendered onto the screen
+* **[Shaders](shaders)** modifying pixels onto the screen
