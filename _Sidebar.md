@@ -3,7 +3,7 @@
 :computer: [**Screens**](screens)
 * [Screen Transitions](screen-transitions)
 
-:movie_camera: [**Rendering**](rendering)
+:movie_camera: [**Graphics**](graphics)
 * [Game Camera](game-camera)
 * [Render Pipeline](render-pipeline)
 * [Shaders](shaders)
