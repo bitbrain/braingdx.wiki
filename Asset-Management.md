@@ -40,6 +40,8 @@ public interface Assets {
 ```
 ### Enabling smart asset loading
 
+> this feature is not available for HTML projects!
+
 After doing that you simply enable smart asset loading within your `BrainGdxGame` class:
 ```java
 public class MyGame extends BrainGdxGame {
