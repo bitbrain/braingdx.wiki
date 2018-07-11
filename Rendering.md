@@ -1,4 +1,4 @@
-The solutions are so called `Renderer` implementations. A `Renderer` describes how a game object should get rendered:
+A `Renderer` describes how a game object should get rendered:
 
 ```java
 public class MyRenderer implements GameObjectRenderer {
