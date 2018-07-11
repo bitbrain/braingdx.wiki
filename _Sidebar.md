@@ -4,6 +4,7 @@
 * [Screen Transitions](screen-transitions)
 
 :movie_camera: [**Graphics**](graphics)
+* [Rendering](rendering)
 * [Game Camera](game-camera)
 * [Render Pipeline](render-pipeline)
 * [Shaders](shaders)
