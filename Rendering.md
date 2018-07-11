@@ -29,7 +29,7 @@ brainGDX already comes with various predefined renderers which you can use to de
 
 ## Registering a renderer
 
-As explained in the [Rendering chapter](https://github.com/bitbrain/braingdx/wiki/02.-Rendering) we need to register a renderer in order to display game objects on the screen:
+We need to register a renderer in order to display game objects on the screen:
 ```java
 // Retrieve the renderManager instance
 RenderManager renderManager = context.getRenderManager();
