@@ -34,7 +34,7 @@ As explained in the [Rendering chapter](https://github.com/bitbrain/braingdx/wik
 // Retrieve the renderManager instance
 RenderManager renderManager = context.getRenderManager();
 // Registering a new renderer for game objects of type '1'
-renderManager.register(1, new QuadRenderer(Color.RED));
+renderManager.register(1, new SpriteRenderer(Assets.Textures.PLAYER));
 ```
 When running again you should see a red square on the screen. 
 
