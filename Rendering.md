@@ -27,4 +27,17 @@ brainGDX already comes with various predefined renderers which you can use to de
 * **AnimationRenderer** renders a defined animation.
 * **ParticleRenderer** renders a particle effect onto the given renderer (decorator).
 
-To learn how to use the renderers in order to display entities on the screen [continue with the next chapter](https://github.com/bitbrain/braingdx/wiki/game-world).
+## Registering a renderer
+
+As explained in the [Rendering chapter](https://github.com/bitbrain/braingdx/wiki/02.-Rendering) we need to register a renderer in order to display game objects on the screen:
+```java
+// Retrieve the renderManager instance
+RenderManager renderManager = context.getRenderManager();
+// Registering a new renderer for game objects of type '1'
+renderManager.register(1, new QuadRenderer(Color.RED));
+// Set the type to '1'
+object.setType(1);
+```
+When running again you should see a red square on the screen. 
+
+To learn how to use the renderers, especially how to add actual game objects to your game [continue with the next chapter](https://github.com/bitbrain/braingdx/wiki/game-world).
