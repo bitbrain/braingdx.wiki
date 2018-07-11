@@ -1,3 +1,5 @@
+**DEPRECATED!**
+
 Animations [are already supported](https://github.com/libgdx/libgdx/wiki/2D-Animation) by **libgdx** natively. However, this implementation is too generic to fit into the **braingdx** framework. Instead, **braingdx** implements its own *Animation Utility* which is easy to use. Imagine the following spritesheet:
 
 ![SpriteSheet](https://github.com/bitbrain/braingdx/raw/master/demo/assets/rpg/character-tiles.png)
