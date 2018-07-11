@@ -9,19 +9,6 @@ object.setPosition(100, 200);
 ```
 When running the game you will not see anything because the concept of game objects is virtual. Game objects exist in the game world but the game world does not know how to display them. Also the game objects itself have no information about rendering since they are stateful plain Java objects.
 
-## Registering a renderer
-
-As explained in the [Rendering chapter](https://github.com/bitbrain/braingdx/wiki/02.-Rendering) we need to register a renderer in order to display game objects on the screen:
-```java
-// Retrieve the renderManager instance
-RenderManager renderManager = context.getRenderManager();
-// Registering a new renderer for game objects of type '1'
-renderManager.register(1, new QuadRenderer(Color.RED));
-// Set the type to '1'
-object.setType(1);
-```
-When running again you should see a red square on the screen. Congratulations. You rendered your first `GameObject` with **braingdx**.
-
 ## World bounds
 
 By default a game world has infinite size in terms of bounds. However, when building a side scroller or space game you want to remove game objects as soon as they leave the screen/bounds of the world. **braingdx** provides a utility of so called *World Bounds*:
