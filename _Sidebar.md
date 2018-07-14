@@ -3,6 +3,8 @@
 :computer: [**Screens**](screens)
 * [Screen Transitions](screen-transitions)
 
+:honey_pot: [**Asset Management**](Asset-Management)
+
 :movie_camera: [**Graphics**](graphics)
 * [Rendering](rendering)
 * [Game Camera](game-camera)
@@ -14,8 +16,6 @@
 :monkey_face: [**Behaviors**](behaviors)
 * [RandomMovementBehavior](randommovementbehavior)
 * [PointLightBehavior](pointlightbehavior)
-
-:honey_pot: [**Asset Management**](Asset-Management)
 
 :flashlight: [**Lighting**](lighting)
 
