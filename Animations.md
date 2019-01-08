@@ -115,9 +115,10 @@ for (NPC npc : NPC.values()) {
                .build();
    // register each NPC config to the render manager by using the ENUM name as a key
    context.getRenderManager().register(npc.name(), new AnimationRenderer(spriteSheet, config, 
-      // We have to define a new animation type resolver. Instead of using the type of the `GameObject` class
-      // we now use the orientation attribute of a game object which is automatically configured when using
-      // RasteredMovementBehavior class
+      // We have to define a new animation type resolver. Instead of using the 
+      // type of the `GameObject` class
+      // we now use the orientation attribute of a game object which is 
+      // automatically configured when using RasteredMovementBehavior class
       new AnimationTypeResolver<GameObject>() {
             @Override
             public Object getAnimationType(GameObject object) {
