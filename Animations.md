@@ -15,7 +15,7 @@ As you can see the sprite sheet contains 8 different characters in total, each o
 // The ID of your character
 final int RPG_CHARACTER_ID = 1;
 Texture texture = SharedAssetManager.getInstance().get(Assets.RPG.CHARACTER_TILESET);
-// Convert the texture into a sprite sheet and describe how many tiles exist
+// Convert the texture into a sprite sheet by providing the sprite size of 32x48 pixels
 AnimationSpriteSheet sheet = new AnimationSpriteSheet(texture, 32, 48);
 // Describe how GameObjects of type 'RPG_CHARACTER_ID' should be rendered
 context.getRenderManager().register(RPG_CHARACTER_ID, new AnimationRenderer(sheet,
@@ -63,12 +63,6 @@ public enum NPC {
 
    public int getIndexY() {
       return indexY;
-   }
-
-   public static NPC random() {
-      NPC[] values = values();
-      int size = values.length;
-      return values[(int) (size * Math.random())];
    }
 }
 ```
@@ -129,7 +123,7 @@ for (NPC npc : NPC.values()) {
       new Enabler<GameObject>() {
             @Override
             public boolean isEnabledFor(GameObject target) {
-               return target.getOffsetX() > 0 || target.getOffsetY() > 0;
+               return target.getOffsetX() != 0 || target.getOffsetY() != 0;
             }
       }));
 }
