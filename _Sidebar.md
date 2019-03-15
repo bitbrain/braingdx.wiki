@@ -23,4 +23,6 @@
 
 :running: [**Animations**](animations)
 
+:microscope: [**UI Components](UI-components)
+
 :sound: [**Audio**](audio)
