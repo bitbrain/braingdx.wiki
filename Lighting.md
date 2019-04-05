@@ -32,3 +32,4 @@ config.shadows(false) // disable shadows
 // Apply configuration
 context.getLightingManager().setConfig(config);
 ```
+![lighting](https://github.com/bitbrain/braingdx/blob/master/physics.gif)
