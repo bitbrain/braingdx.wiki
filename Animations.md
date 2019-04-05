@@ -128,6 +128,7 @@ for (NPC npc : NPC.values()) {
       }));
 }
 ```
+![animation](https://github.com/bitbrain/braingdx/blob/master/rpg.gif)
 
 ## Animating UI elements
 
