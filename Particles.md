@@ -16,3 +16,5 @@ It is also possible to dynamically create effects:
 GameObject object = context.getGameWorld().addGameObject();
 context.getBehaviorManager().apply(object, new ParticleBehavior("my-particle-effect.p", manager));
 ```
+
+![particles](https://github.com/bitbrain/braingdx/blob/master/particles.gif)
