@@ -3,13 +3,13 @@
 :computer: [**Screens**](screens)
 * [Screen Transitions](screen-transitions)
 
-:honey_pot: [**Asset Management**](Asset-Management)
-
 :movie_camera: [**Graphics**](graphics)
 * [Rendering](rendering)
 * [Game Camera](game-camera)
 * [Render Pipeline](render-pipeline)
 * [Shaders](shaders)
+
+:honey_pot: [**Asset Management**](Asset-Management)
 
 :earth_asia: [**Game World**](game-world)
 
