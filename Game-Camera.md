@@ -2,13 +2,13 @@ We can display game objects on the screen but we can not move in the world witho
 ```java
 GameCamera camera = context.getGameCamera();
 // Camera now tracks the game object
-camera.setTracking(object);
+camera.setTrackingTarget(object);
 // Speed how fast the camera should track the game object
-camera.setTrackingSpeed(2f);
+camera.setTargetTrackingSpeed(2f);
 // Determines how the camera should apply zoom when tracking
-camera.setTrackingZoomScale(2.5f);
+camera.setZoomScalingFactor(2.5f);
 // Focus the camera into the middle of the game object/screen (default)
-camera.focus();
+camera.focusCentered();
 // Retrieve the libgdx camera
-OrthographicCamera libgdxCamera = camera.getInternalCamera();
+Camera libgdxCamera = camera.getInternalCamera();
 ```
