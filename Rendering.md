@@ -31,4 +31,4 @@ renderManager.register(1, new SpriteRenderer(Assets.Textures.PLAYER));
 ```
 When running again you should see a red square on the screen. 
 
-To learn how to use the renderers, especially how to add actual game objects to your game [continue with the next chapter](https://github.com/bitbrain/braingdx/wiki/game-world).
+To learn how to use the renderers, especially how to add actual game objects to your game [learn more about game worlds](https://github.com/bitbrain/braingdx/wiki/game-world). Also [learn more about the game camera](https://github.com/bitbrain/braingdx/wiki/game-camera) and how to track player movement.
