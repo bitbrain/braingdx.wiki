@@ -14,9 +14,8 @@ public class MyRenderer implements GameObjectRenderer {
 }
 ```
 brainGDX already comes with various predefined renderers which you can use to describe the render behavior for your entities:
-* **SpriteRenderer** renders a defined sprite.
-* **AnimationRenderer** renders a defined animation.
-* **ParticleRenderer** renders a particle effect onto the given renderer (decorator).
+* [SpriteRenderer](https://bitbrain.github.io/braingdx/docs/latest/de/bitbrain/braingdx/graphics/renderer/SpriteRenderer.html) renders a defined sprite.
+* [AnimationRenderer](https://bitbrain.github.io/braingdx/docs/latest/de/bitbrain/braingdx/graphics/animation/AnimationRenderer.html) renders a defined animation.
 
 ## Registering a renderer
 
