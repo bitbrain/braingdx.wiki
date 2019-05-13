@@ -14,8 +14,6 @@ public class MyRenderer implements GameObjectRenderer {
 }
 ```
 brainGDX already comes with various predefined renderers which you can use to describe the render behavior for your entities:
-* **QuadRenderer** renders a quad.
-* **CircleRenderer** renders a circle.
 * **SpriteRenderer** renders a defined sprite.
 * **AnimationRenderer** renders a defined animation.
 * **ParticleRenderer** renders a particle effect onto the given renderer (decorator).
