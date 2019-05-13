@@ -16,12 +16,12 @@ It is possible to completely replace the existing render pipeline with your own 
 * **World UI** this layer renders the world stage onto the screen. Note, the world UI combined matrix is modified by the game camera automatically
 * **UI** the UI of the game
 
-## Accessing a render pipe
+## Adding shader effects to a render pipe
 
 In order to access a render pipe:
 ```java
-RenderPipeline pipeline = context.getRenderPipeline();
-RenderPipe pipe = pipeline.getPipe(RenderPipeIds.WORLD);
+Bloom bloomShader = new Bloom(width, height);
+context.getRenderPipeline().addEffects(RenderPipeIds.WORLD, bloomShader);
 ```
 
 ## Replacing a render pipe
