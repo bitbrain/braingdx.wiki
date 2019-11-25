@@ -6,7 +6,7 @@ Animations [are already supported](https://github.com/libgdx/libgdx/wiki/2D-Anim
 
 Given the following spritesheet:
 
-![SpriteSheet](https://github.com/bitbrain/braingdx/raw/master/demo/assets/rpg/character-tiles.png)
+![SpriteSheet](https://github.com/bitbrain/braingdx-examples/blob/master/core/assets/tmx/character-tiles.png?raw=true)
 
 As you can see the sprite sheet contains 8 different characters in total, each of them has 4 different animations for each direction. This is how you can animate the second character from the top left in **braingdx**:
 ```java
