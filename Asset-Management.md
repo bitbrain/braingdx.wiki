@@ -54,46 +54,25 @@ public class MyGame extends BrainGdxGame {
     /** rest of the class **/
 }
 ```
-**braingdx** will automatically pick up your assets and load them respectively. **braingdx** knows how to translate assets into Java objects (e.g. [Texture](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/graphics/Texture.html), [Music](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Music.html), [Sound](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Sound.html), [TiledMap](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/maps/tiled/TiledMap.html)) by scanning the name of the sub-interface in your `Assets` interface.
+**braingdx** will automatically pick up your assets and load them respectively. **braingdx** knows how to translate assets into Java objects (e.g. [Texture](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/graphics/Texture.html), [Music](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Music.html), [Sound](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Sound.html), [TiledMap](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/maps/tiled/TiledMap.html)) by looking for `@AssetSource` annotations.
 
-### Smart Loading Configuration
-
-The following configuration is provided by default:
-
-| Interface Name|LibGdx Class |Notes
-|----|----|----|
-| Sounds | [Sound](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Sound.html) ||
-| Musics | [Music](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/audio/Music.html) ||
-| BitmapFonts | [BitmapFont](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/graphics/g2d/BitmapFont.html) ||
-| Fonts | [FreeTypeFontGenerator](https://github.com/libgdx/libgdx/wiki/Gdx-freetype) |*depends on Freetype|
-| Particles | [ParticleEffect](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/graphics/g2d/ParticleEffect.html) |
-| TiledMaps | [TiledMap](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/maps/tiled/TiledMap.html) |
-
-The configuration can be changed or extended by providing it on initialization:
-```java
-public class MyGame extends BrainGdxGame {
-
-    @Override
-    protected GameAssetLoader getAssetLoader() {
-       SmartAssetLoaderConfiguration config = SmartAssetLoader.defaultConfiguration();
-       config.getClassMapping.put("CustomType", Custom.class);
-       // Make sure to register the loading of this new asset
-       SharedAssetManager.getInstance().register(Custom.class, new CustomLoader(SharedAssetManager.fileHandleResolver));
-	   return new SmartAssetLoader(Assets.class, config);
-    }
-
-    /** rest of the class **/
-}
-```
 Doing that allows you to load custom asset types by defining them inside your `Assets` interface:
 ```java
 public interface Assets {
+
+   @AssetSource(directory = "textures", assetClass = Texture.class)
    interface Textures {
       String PLAYER = "player.png";
    }
+
+   @AssetSource(assetClass = CustomType.class)
    interface CustomType {
       String CUSTOM_ASSET = "asset.custom";
    }
+
+   @AssetSource(assetClass = FreeTypeFontGenerator.class)
+   String MY_FONT = "font.ttf";
+
    /** more assets defined below **/
 }
 ```
@@ -101,6 +80,5 @@ Read more on [this article how to register custom assets in libgdx](https://gith
 ### Accessing smart loaded assets
 In order to access an asset, simply do the following:
 ```java
-AssetManager assetManager = SharedAssetManager.getInstance();
-Texture playerTexture = assetManager.get(Assets.Textures.PLAYER, Texture.class);
+Texture playerTexture = Asset.get(Assets.Textures.PLAYER, Texture.class);
 ```
