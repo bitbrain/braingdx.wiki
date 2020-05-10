@@ -1,6 +1,6 @@
 The concept of a screen is already implemented in [libgdx](https://github.com/libgdx/libgdx/wiki/Extending-the-simple-game). They control the menu flow of your game. Screens give players access to various game features and menus, such as main menu, credits, settings or ingame features. Let us create a first screen in the **core** project of your libgdx game:
 ```java
-public class MyScreen extends AbstractScreen<BrainGdxGame> {
+public class MyScreen extends BrainGdxScreen2D {
 
     // Required constructor by brainGDX
     public MyScreen (BrainGdxGame game) {
@@ -8,7 +8,7 @@ public class MyScreen extends AbstractScreen<BrainGdxGame> {
     }
 
     @Override
-    protected void onCreate(GameContext context) {
+    protected void onCreate(GameContext2D context) {
         // is called when the screen stage is created.
     }
 }
